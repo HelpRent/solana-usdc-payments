@@ -1,0 +1,2 @@
+solders==0.28.0       # building and signing transfers, for the payer scripts
+segno==1.6.6          # optional: QR codes on the checkout page
