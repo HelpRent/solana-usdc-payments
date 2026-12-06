@@ -147,8 +147,8 @@ sequenceDiagram
   keeps them in a database with a unique index on the signature.
 - Base and Arc. The same two flows on those chains run at
   [helprentdanang.com](https://helprentdanang.com/for-agents/):
-  [arc-usdc-payments](https://github.com/PaulBurgEth/arc-usdc-payments) for Arc,
-  [x402-paid-endpoint](https://github.com/PaulBurgEth/x402-paid-endpoint) for Base.
+  [arc-usdc-payments](https://github.com/HelpRent/arc-usdc-payments) for Arc,
+  [x402-paid-endpoint](https://github.com/HelpRent/x402-paid-endpoint) for Base.
 
 ## Licence
 
